@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/nosyed-bot/idlefarm-updates/main/IdleFarm.apk",
+  "notes": "v1.1: verificação de atualizações integrada. Contas isoladas, reconexão automática e alertas."
+}
